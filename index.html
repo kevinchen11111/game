@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>蜜蜂授粉遊戲</title>
+  <script>
+    /* 每次重整產生新時間戳，強制瀏覽器略過暫存重新載入 CSS */
+    var _v = Date.now();
+    document.write('<link rel="stylesheet" href="style.css?v=' + _v + '">');
+  </script>
+</head>
+<body>
+  <div id="game-wrapper">
+
+    <!-- 遊戲場景區域 -->
+    <div id="game-scene">
+
+      <!-- 蜜蜂：最左邊，垂直置中 -->
+      <img id="bee" src="bee.png" alt="蜜蜂" />
+
+      <!-- 蜻蜓：場景左側偏右，垂直置中 -->
+      <img id="dragonfly" src="dragonfly.png" alt="蜻蜓" />
+
+      <!-- 粉紅花：場景上方，中央偏左 -->
+      <img id="flower-pink" src="flower1.png" alt="粉紅花" />
+
+      <!-- 草莓：場景中央偏下 -->
+      <img id="berry" src="berry.png" alt="草莓" />
+
+      <!-- 蒜頭：場景右中偏上 -->
+      <img id="scallion" src="scallion.png" alt="蒜頭" />
+
+      <!-- 紅花：場景右側 -->
+      <img id="flower-red" src="Flower-4.png" alt="紅花" />
+
+    </div><!-- end game-scene -->
+
+    <!-- 方向控制區：底部獨立區塊 -->
+    <div id="controls">
+      <img id="btn-up"    class="arrow-btn" src="arrow.png" alt="上" />
+      <img id="btn-down"  class="arrow-btn" src="arrow.png" alt="下" />
+      <img id="btn-left"  class="arrow-btn" src="arrow.png" alt="左" />
+      <img id="btn-right" class="arrow-btn" src="arrow.png" alt="右" />
+    </div><!-- end controls -->
+
+  </div><!-- end game-wrapper -->
+
+  <script>
+    /* 同樣機制：用時間戳強制重新載入 JS */
+    document.write('<script src="game.js?v=' + _v + '"><\/script>');
+  </script>
+</body>
+</html>
